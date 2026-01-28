@@ -1,0 +1,53 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border: none;
+    border-radius: 10px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .card {
+        margin-bottom: 15px;
+    }
+    
+    .btn-lg {
+        padding: 12px;
+        font-size: 16px;
+    }
+    
+    .table-responsive {
+        font-size: 14px;
+    }
+}
+
+/* Custom Styles */
+.message-preview {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.template-btn {
+    transition: all 0.3s ease;
+}
+
+.template-btn:hover {
+    transform: translateY(-2px);
+}

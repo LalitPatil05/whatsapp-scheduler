@@ -46,7 +46,7 @@ if (session_status() == PHP_SESSION_NONE) {
                 <span class="navbar-text me-3">
                     <i class="fas fa-user"></i> <?php echo $_SESSION['user_name']; ?>
                 </span>
-                <a class="nav-link" href="logout.php">Logout</a>
+                <a class="nav-link" href="<?php echo dirname($_SERVER['PHP_SELF']) == '/whatsapp-scheduler' ? 'logout.php' : '../logout.php'; ?>">Logout</a>
             </div>
         </div>
     </nav>
@@ -57,35 +57,52 @@ if (session_status() == PHP_SESSION_NONE) {
                 <div class="position-sticky pt-3">
                     <ul class="nav flex-column">
                         <li class="nav-item">
-                            <a class="nav-link active" href="index.php">
+                            <a class="nav-link active" href="/whatsapp-scheduler/index.php">
                                 <i class="fas fa-home"></i> Dashboard
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="compose.php">
+                            <a class="nav-link" href="/whatsapp-scheduler/compose.php">
                                 <i class="fas fa-edit"></i> Compose Message
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="contacts.php">
+                            <a class="nav-link" href="/whatsapp-scheduler/contacts.php">
                                 <i class="fas fa-address-book"></i> Contacts
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="templates.php">
+                            <a class="nav-link" href="/whatsapp-scheduler/templates.php">
                                 <i class="fas fa-sticky-note"></i> Templates
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="schedule.php">
+                            <a class="nav-link" href="/whatsapp-scheduler/schedule.php">
                                 <i class="fas fa-clock"></i> Scheduled
+                            </a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/whatsapp-scheduler/bulk/compose.php">
+                                <i class="fas fa-users"></i> Bulk Message
+                            </a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/whatsapp-scheduler/campaigns/index.php">
+                                <i class="fas fa-rocket"></i> Campaigns
+                            </a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/whatsapp-scheduler/analytics/">
+                                <i class="fas fa-chart-bar"></i> Analytics
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="history.php">
+                            <a class="nav-link" href="/whatsapp-scheduler/history.php">
                                 <i class="fas fa-history"></i> History
                             </a>
                         </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="/whatsapp-scheduler/admin/settings.php">
+                            <i class="fas fa-cog"></i> Settings
+                        </a>
+                    </li>
                     </ul>
                 </div>
             </nav>
